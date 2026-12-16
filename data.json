@@ -249,6 +249,13 @@
    "n": "Nadim",
    "gid": "Nadim_FC",
    "ph": "img/mxoj37w06g8c.jpg"
+  },
+  {
+   "id": "mmxpswbbefcu",
+   "n": "Md.Soydur Rahman",
+   "gid": "ASQL-356-332-327",
+   "ph": "",
+   "paid": "bKash"
   }
  ],
  "groups": {
@@ -277,14 +284,7 @@
    }
   ]
  },
- "reqs": [
-  {
-   "id": "qmxpsvzci",
-   "n": "Md.Soydur Rahman",
-   "gid": "ASQL-356-332-327",
-   "pm": "bKash"
-  }
- ],
+ "reqs": [],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
