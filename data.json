@@ -277,7 +277,14 @@
    }
   ]
  },
- "reqs": [],
+ "reqs": [
+  {
+   "id": "qmxpsvzci",
+   "n": "Md.Soydur Rahman",
+   "gid": "ASQL-356-332-327",
+   "pm": "bKash"
+  }
+ ],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
