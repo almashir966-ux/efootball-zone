@@ -186,122 +186,280 @@
    "id": "mmxrnucpzul8",
    "n": "Shariar",
    "gid": "Sahriar_FC",
-   "ph": "img/mxrnuan4ez38.jpg"
+   "ph": "img/mxrnuan4ez38.jpg",
+   "sel": false
   },
   {
    "id": "mmxrnv1uchu3",
    "n": "Shadik",
    "gid": "SR_10",
-   "ph": "img/mxrnuzr8tj20.jpg"
+   "ph": "img/mxrnuzr8tj20.jpg",
+   "sel": false
   },
   {
    "id": "mmxrnvp0d9b2",
    "n": "Junayed",
    "gid": "Junayed_FC",
-   "ph": "img/mxrnvn0wni1n.jpg"
+   "ph": "img/mxrnvn0wni1n.jpg",
+   "sel": false
   },
   {
    "id": "mmxrnwcdjunw",
    "n": "Faysal",
    "gid": "Faysal_FC",
-   "ph": "img/mxrnwa54spkm.jpg"
+   "ph": "img/mxrnwa54spkm.jpg",
+   "sel": false
   },
   {
    "id": "mmxrnwzebvhi",
    "n": "Abdullah",
    "gid": "Abdullah_FC",
-   "ph": "img/mxrnwwr8j7h9.jpg"
+   "ph": "img/mxrnwwr8j7h9.jpg",
+   "sel": false
   },
   {
    "id": "mmxrnylp1wwh",
    "n": "Bayzid",
    "gid": "BYZID_BRO",
    "ph": "img/mxrnyst0kp69.jpg",
-   "paid": "bKash"
+   "paid": "bKash",
+   "sel": false
   },
   {
    "id": "mmxrnzo40bis",
    "n": "Foysal Ahmed",
    "gid": "ASQL-001-458-763",
    "ph": "img/mxro0hu1mibx.jpg",
-   "paid": "bKash"
+   "paid": "bKash",
+   "sel": false
   },
   {
    "id": "mmxro24qwrkc",
    "n": "Muzahid",
    "gid": "Muzahid_FC",
-   "ph": ""
+   "ph": "",
+   "sel": false
   },
   {
    "id": "mmxro3g3lem2",
    "n": "Musahid 2",
    "gid": "Musahid_FC",
-   "ph": "img/mxro3ds8bgpl.jpg"
+   "ph": "img/mxro3ds8bgpl.jpg",
+   "sel": false
   },
   {
    "id": "mmxro4du2h7d",
    "n": "Imam",
    "gid": "Imam_FC",
-   "ph": ""
+   "ph": "",
+   "sel": false
   },
   {
    "id": "mmxro535f3oj",
    "n": "Light Yagami",
    "gid": "ASAA-798-774-591",
    "ph": "img/mxro5bqcs723.jpg",
-   "paid": "bKash"
+   "paid": "bKash",
+   "sel": false
   },
   {
    "id": "mmxro6d3sul7",
    "n": "MAHI",
    "gid": "ASFZ-962-534-311",
    "ph": "img/mxrobyslv76k.jpg",
-   "paid": "bKash"
+   "paid": "bKash",
+   "sel": false
   },
   {
    "id": "mmxro8yrrpfw",
    "n": "MD YASIR ARAFAT TULON",
    "gid": "ASKD-855-026-927",
    "ph": "img/mxro940k6tq8.jpg",
-   "paid": "bKash"
+   "paid": "bKash",
+   "sel": false
   },
   {
    "id": "mmxroa2ru78x",
    "n": "Shuvro",
    "gid": "GBB_MBB",
    "ph": "img/mxroa9e5gzd7.jpg",
-   "paid": "Nagad"
+   "paid": "Nagad",
+   "sel": false
   },
   {
    "id": "mmxrof91a5n8",
    "n": "Lisan",
    "gid": "Lisan_FC",
-   "ph": "img/mxrof5r7npmp.jpg"
+   "ph": "img/mxrof5r7npmp.jpg",
+   "sel": false
   },
   {
    "id": "mmxroi2f8w12",
    "n": "Nadim",
    "gid": "Nadim_FC",
-   "ph": "img/mxroi061iwu4.jpg"
+   "ph": "img/mxroi061iwu4.jpg",
+   "sel": false
   },
   {
    "id": "mmxrol9i1pen",
    "n": "Saydur",
    "gid": "Saydur_FC",
-   "ph": ""
+   "ph": "",
+   "sel": false
   }
  ],
  "groups": {
-  "A": [],
-  "B": [],
-  "C": [],
-  "D": [],
-  "E": [],
-  "F": [],
-  "G": [],
-  "H": []
+  "A": [
+   "mmxrnvp0d9b2",
+   "mmxro4du2h7d",
+   "mmxrnwzebvhi"
+  ],
+  "B": [
+   "mmxro24qwrkc",
+   "mmxrntmz04rw",
+   "mmxroi2f8w12"
+  ],
+  "C": [
+   "mmxrnucpzul8",
+   "mmxro3g3lem2",
+   "mmxrnylp1wwh"
+  ],
+  "D": [
+   "mmxrnv1uchu3",
+   "mmxrnzo40bis",
+   "mmxro6d3sul7"
+  ],
+  "E": [
+   "mmxro535f3oj",
+   "mmxrol9i1pen"
+  ],
+  "F": [
+   "mmxrnsy6cs2s",
+   "mmxroa2ru78x"
+  ],
+  "G": [
+   "mmxrnwcdjunw",
+   "mmxrof91a5n8"
+  ],
+  "H": [
+   "mmxrns9cb87b",
+   "mmxro8yrrpfw"
+  ]
  },
- "m": [],
+ "m": [
+  {
+   "g": "A",
+   "a": "mmxrnvp0d9b2",
+   "b": "mmxro4du2h7d",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxrnvp0d9b2",
+   "b": "mmxrnwzebvhi",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxro4du2h7d",
+   "b": "mmxrnwzebvhi",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxro24qwrkc",
+   "b": "mmxrntmz04rw",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxro24qwrkc",
+   "b": "mmxroi2f8w12",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrntmz04rw",
+   "b": "mmxroi2f8w12",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxrnucpzul8",
+   "b": "mmxro3g3lem2",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxrnucpzul8",
+   "b": "mmxrnylp1wwh",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxro3g3lem2",
+   "b": "mmxrnylp1wwh",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrnv1uchu3",
+   "b": "mmxrnzo40bis",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrnv1uchu3",
+   "b": "mmxro6d3sul7",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrnzo40bis",
+   "b": "mmxro6d3sul7",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "E",
+   "a": "mmxro535f3oj",
+   "b": "mmxrol9i1pen",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "F",
+   "a": "mmxrnsy6cs2s",
+   "b": "mmxroa2ru78x",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "G",
+   "a": "mmxrnwcdjunw",
+   "b": "mmxrof91a5n8",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "H",
+   "a": "mmxrns9cb87b",
+   "b": "mmxro8yrrpfw",
+   "sa": null,
+   "sb": null
+  }
+ ],
  "ko": {},
  "auth": {
   "users": [
