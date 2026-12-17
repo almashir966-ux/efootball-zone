@@ -2,8 +2,8 @@
  "cfg": {
   "title": "0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
   "fee": "40 Taka",
-  "groups": 8,
-  "per": 3,
+  "groups": 4,
+  "per": 5,
   "n1": "EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
   "n2": "Champion ৩৭০৳ | Runner-up ১৩০৳ | 3rd place ১০০",
   "wa": "01327233549",
@@ -34,7 +34,7 @@
   "slides": [
    {
     "t": "0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
-    "s": "এন্ট্রি ফি 40 Taka · 20 জন · 8 গ্রুপ",
+    "s": "এন্ট্রি ফি 40 Taka · 20 জন · 4 গ্রুপ",
     "img": "img/mxrn0fj4hmx1.jpg",
     "br": "100"
    },
@@ -149,14 +149,10 @@
   },
   "cap": 20,
   "gs": [
-   3,
-   3,
-   3,
-   3,
-   2,
-   2,
-   2,
-   2
+   5,
+   5,
+   5,
+   5
   ],
   "capClose": true
  },
@@ -166,56 +162,56 @@
    "n": "Shihab",
    "gid": "Shihab_FC",
    "ph": "img/mxrns6xtz6p3.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnsy6cs2s",
    "n": "Kanai",
    "gid": "Kanai_FC",
    "ph": "img/mxrnsvzad82o.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrntmz04rw",
    "n": "Tawhid",
    "gid": "Tawhid_FC",
    "ph": "img/mxrntkxafyrk.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnucpzul8",
    "n": "Shariar",
    "gid": "Sahriar_FC",
    "ph": "img/mxrnuan4ez38.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnv1uchu3",
    "n": "Shadik",
    "gid": "SR_10",
    "ph": "img/mxrnuzr8tj20.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnvp0d9b2",
    "n": "Junayed",
    "gid": "Junayed_FC",
    "ph": "img/mxrnvn0wni1n.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnwcdjunw",
    "n": "Faysal",
    "gid": "Faysal_FC",
    "ph": "img/mxrnwa54spkm.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnwzebvhi",
    "n": "Abdullah",
    "gid": "Abdullah_FC",
    "ph": "img/mxrnwwr8j7h9.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnylp1wwh",
@@ -223,7 +219,7 @@
    "gid": "BYZID_BRO",
    "ph": "img/mxrnyst0kp69.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnzo40bis",
@@ -231,28 +227,28 @@
    "gid": "ASQL-001-458-763",
    "ph": "img/mxro0hu1mibx.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro24qwrkc",
    "n": "Muzahid",
    "gid": "Muzahid_FC",
    "ph": "",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro3g3lem2",
    "n": "Musahid 2",
    "gid": "Musahid_FC",
    "ph": "img/mxro3ds8bgpl.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro4du2h7d",
    "n": "Imam",
    "gid": "Imam_FC",
    "ph": "",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro535f3oj",
@@ -260,7 +256,7 @@
    "gid": "ASAA-798-774-591",
    "ph": "img/mxro5bqcs723.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro6d3sul7",
@@ -268,7 +264,7 @@
    "gid": "ASFZ-962-534-311",
    "ph": "img/mxrobyslv76k.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro8yrrpfw",
@@ -276,7 +272,7 @@
    "gid": "ASKD-855-026-927",
    "ph": "img/mxro940k6tq8.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxroa2ru78x",
@@ -284,178 +280,338 @@
    "gid": "GBB_MBB",
    "ph": "img/mxroa9e5gzd7.jpg",
    "paid": "Nagad",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrof91a5n8",
    "n": "Lisan",
    "gid": "Lisan_FC",
    "ph": "img/mxrof5r7npmp.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxroi2f8w12",
    "n": "Nadim",
    "gid": "Nadim_FC",
    "ph": "img/mxroi061iwu4.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrol9i1pen",
    "n": "Saydur",
    "gid": "Saydur_FC",
    "ph": "",
-   "sel": false
+   "sel": true
   }
  ],
  "groups": {
   "A": [
-   "mmxrnvp0d9b2",
-   "mmxro4du2h7d",
-   "mmxrnwzebvhi"
-  ],
-  "B": [
-   "mmxro24qwrkc",
-   "mmxrntmz04rw",
-   "mmxroi2f8w12"
-  ],
-  "C": [
-   "mmxrnucpzul8",
+   "mmxro535f3oj",
+   "mmxrol9i1pen",
    "mmxro3g3lem2",
-   "mmxrnylp1wwh"
-  ],
-  "D": [
-   "mmxrnv1uchu3",
-   "mmxrnzo40bis",
+   "mmxrnucpzul8",
    "mmxro6d3sul7"
   ],
-  "E": [
-   "mmxro535f3oj",
-   "mmxrol9i1pen"
-  ],
-  "F": [
-   "mmxrnsy6cs2s",
-   "mmxroa2ru78x"
-  ],
-  "G": [
+  "B": [
+   "mmxrnv1uchu3",
    "mmxrnwcdjunw",
-   "mmxrof91a5n8"
+   "mmxrnvp0d9b2",
+   "mmxro4du2h7d",
+   "mmxrntmz04rw"
   ],
-  "H": [
-   "mmxrns9cb87b",
-   "mmxro8yrrpfw"
+  "C": [
+   "mmxro8yrrpfw",
+   "mmxrnylp1wwh",
+   "mmxroa2ru78x",
+   "mmxrnwzebvhi",
+   "mmxro24qwrkc"
+  ],
+  "D": [
+   "mmxrof91a5n8",
+   "mmxrnsy6cs2s",
+   "mmxroi2f8w12",
+   "mmxrnzo40bis",
+   "mmxrns9cb87b"
   ]
  },
  "m": [
   {
    "g": "A",
-   "a": "mmxrnvp0d9b2",
-   "b": "mmxro4du2h7d",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "A",
-   "a": "mmxrnvp0d9b2",
-   "b": "mmxrnwzebvhi",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "A",
-   "a": "mmxro4du2h7d",
-   "b": "mmxrnwzebvhi",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "B",
-   "a": "mmxro24qwrkc",
-   "b": "mmxrntmz04rw",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "B",
-   "a": "mmxro24qwrkc",
-   "b": "mmxroi2f8w12",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "B",
-   "a": "mmxrntmz04rw",
-   "b": "mmxroi2f8w12",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "C",
-   "a": "mmxrnucpzul8",
-   "b": "mmxro3g3lem2",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "C",
-   "a": "mmxrnucpzul8",
-   "b": "mmxrnylp1wwh",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "C",
-   "a": "mmxro3g3lem2",
-   "b": "mmxrnylp1wwh",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "D",
-   "a": "mmxrnv1uchu3",
-   "b": "mmxrnzo40bis",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "D",
-   "a": "mmxrnv1uchu3",
-   "b": "mmxro6d3sul7",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "D",
-   "a": "mmxrnzo40bis",
-   "b": "mmxro6d3sul7",
-   "sa": null,
-   "sb": null
-  },
-  {
-   "g": "E",
    "a": "mmxro535f3oj",
    "b": "mmxrol9i1pen",
    "sa": null,
    "sb": null
   },
   {
-   "g": "F",
-   "a": "mmxrnsy6cs2s",
+   "g": "A",
+   "a": "mmxro535f3oj",
+   "b": "mmxro3g3lem2",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxro535f3oj",
+   "b": "mmxrnucpzul8",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxro535f3oj",
+   "b": "mmxro6d3sul7",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxrol9i1pen",
+   "b": "mmxro3g3lem2",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxrol9i1pen",
+   "b": "mmxrnucpzul8",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxrol9i1pen",
+   "b": "mmxro6d3sul7",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxro3g3lem2",
+   "b": "mmxrnucpzul8",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxro3g3lem2",
+   "b": "mmxro6d3sul7",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "A",
+   "a": "mmxrnucpzul8",
+   "b": "mmxro6d3sul7",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnv1uchu3",
+   "b": "mmxrnwcdjunw",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnv1uchu3",
+   "b": "mmxrnvp0d9b2",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnv1uchu3",
+   "b": "mmxro4du2h7d",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnv1uchu3",
+   "b": "mmxrntmz04rw",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnwcdjunw",
+   "b": "mmxrnvp0d9b2",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnwcdjunw",
+   "b": "mmxro4du2h7d",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnwcdjunw",
+   "b": "mmxrntmz04rw",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnvp0d9b2",
+   "b": "mmxro4du2h7d",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxrnvp0d9b2",
+   "b": "mmxrntmz04rw",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "B",
+   "a": "mmxro4du2h7d",
+   "b": "mmxrntmz04rw",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxro8yrrpfw",
+   "b": "mmxrnylp1wwh",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxro8yrrpfw",
    "b": "mmxroa2ru78x",
    "sa": null,
    "sb": null
   },
   {
-   "g": "G",
-   "a": "mmxrnwcdjunw",
-   "b": "mmxrof91a5n8",
+   "g": "C",
+   "a": "mmxro8yrrpfw",
+   "b": "mmxrnwzebvhi",
    "sa": null,
    "sb": null
   },
   {
-   "g": "H",
-   "a": "mmxrns9cb87b",
-   "b": "mmxro8yrrpfw",
+   "g": "C",
+   "a": "mmxro8yrrpfw",
+   "b": "mmxro24qwrkc",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxrnylp1wwh",
+   "b": "mmxroa2ru78x",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxrnylp1wwh",
+   "b": "mmxrnwzebvhi",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxrnylp1wwh",
+   "b": "mmxro24qwrkc",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxroa2ru78x",
+   "b": "mmxrnwzebvhi",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxroa2ru78x",
+   "b": "mmxro24qwrkc",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "C",
+   "a": "mmxrnwzebvhi",
+   "b": "mmxro24qwrkc",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrof91a5n8",
+   "b": "mmxrnsy6cs2s",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrof91a5n8",
+   "b": "mmxroi2f8w12",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrof91a5n8",
+   "b": "mmxrnzo40bis",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrof91a5n8",
+   "b": "mmxrns9cb87b",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrnsy6cs2s",
+   "b": "mmxroi2f8w12",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrnsy6cs2s",
+   "b": "mmxrnzo40bis",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrnsy6cs2s",
+   "b": "mmxrns9cb87b",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxroi2f8w12",
+   "b": "mmxrnzo40bis",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxroi2f8w12",
+   "b": "mmxrns9cb87b",
+   "sa": null,
+   "sb": null
+  },
+  {
+   "g": "D",
+   "a": "mmxrnzo40bis",
+   "b": "mmxrns9cb87b",
    "sa": null,
    "sb": null
   }
