@@ -207,6 +207,13 @@
    "n": "Abdullah",
    "gid": "Abdullah_FC",
    "ph": "img/mxrnwwr8j7h9.jpg"
+  },
+  {
+   "id": "mmxrnylp1wwh",
+   "n": "Bayzid",
+   "gid": "BYZID_BRO",
+   "ph": "",
+   "paid": "bKash"
   }
  ],
  "groups": {
@@ -235,14 +242,7 @@
    }
   ]
  },
- "reqs": [
-  {
-   "id": "qmxrnyerb",
-   "n": "Bayzid",
-   "gid": "BYZID_BRO",
-   "pm": "bKash"
-  }
- ],
+ "reqs": [],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
