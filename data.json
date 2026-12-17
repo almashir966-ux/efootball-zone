@@ -267,7 +267,14 @@
    }
   ]
  },
- "reqs": [],
+ "reqs": [
+  {
+   "id": "qmxro4z0e",
+   "n": "Light Yagami",
+   "gid": "ASAA-798-774-591",
+   "pm": "bKash"
+  }
+ ],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
