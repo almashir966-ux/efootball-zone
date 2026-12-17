@@ -235,7 +235,14 @@
    }
   ]
  },
- "reqs": [],
+ "reqs": [
+  {
+   "id": "qmxrnyerb",
+   "n": "Bayzid",
+   "gid": "BYZID_BRO",
+   "pm": "bKash"
+  }
+ ],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
