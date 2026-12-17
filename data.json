@@ -260,6 +260,13 @@
    "gid": "ASKD-855-026-927",
    "ph": "img/mxro940k6tq8.jpg",
    "paid": "bKash"
+  },
+  {
+   "id": "mmxroa2ru78x",
+   "n": "Shuvro",
+   "gid": "GBB_MBB",
+   "ph": "",
+   "paid": "Nagad"
   }
  ],
  "groups": {
@@ -288,14 +295,7 @@
    }
   ]
  },
- "reqs": [
-  {
-   "id": "qmxro9y40",
-   "n": "Shuvro",
-   "gid": "GBB_MBB",
-   "pm": "Nagad"
-  }
- ],
+ "reqs": [],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
