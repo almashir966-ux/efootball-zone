@@ -214,6 +214,13 @@
    "gid": "BYZID_BRO",
    "ph": "img/mxrnyst0kp69.jpg",
    "paid": "bKash"
+  },
+  {
+   "id": "mmxrnzo40bis",
+   "n": "Foysal Ahmed",
+   "gid": "ASQL-001-458-763",
+   "ph": "",
+   "paid": "bKash"
   }
  ],
  "groups": {
@@ -242,14 +249,7 @@
    }
   ]
  },
- "reqs": [
-  {
-   "id": "qmxrnzj5m",
-   "n": "Foysal Ahmed",
-   "gid": "ASQL-001-458-763",
-   "pm": "bKash"
-  }
- ],
+ "reqs": [],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
