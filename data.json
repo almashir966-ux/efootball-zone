@@ -274,7 +274,14 @@
    }
   ]
  },
- "reqs": [],
+ "reqs": [
+  {
+   "id": "qmxro68jx",
+   "n": "MAHI",
+   "gid": "ASFZ-962-534-311",
+   "pm": "bKash"
+  }
+ ],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
