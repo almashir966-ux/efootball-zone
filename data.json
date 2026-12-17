@@ -239,6 +239,13 @@
    "n": "Imam",
    "gid": "Imam_FC",
    "ph": ""
+  },
+  {
+   "id": "mmxro535f3oj",
+   "n": "Light Yagami",
+   "gid": "ASAA-798-774-591",
+   "ph": "",
+   "paid": "bKash"
   }
  ],
  "groups": {
@@ -267,14 +274,7 @@
    }
   ]
  },
- "reqs": [
-  {
-   "id": "qmxro4z0e",
-   "n": "Light Yagami",
-   "gid": "ASAA-798-774-591",
-   "pm": "bKash"
-  }
- ],
+ "reqs": [],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
