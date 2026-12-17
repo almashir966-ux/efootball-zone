@@ -246,6 +246,13 @@
    "gid": "ASAA-798-774-591",
    "ph": "img/mxro5bqcs723.jpg",
    "paid": "bKash"
+  },
+  {
+   "id": "mmxro6d3sul7",
+   "n": "MAHI",
+   "gid": "ASFZ-962-534-311",
+   "ph": "",
+   "paid": "bKash"
   }
  ],
  "groups": {
@@ -274,14 +281,7 @@
    }
   ]
  },
- "reqs": [
-  {
-   "id": "qmxro68jx",
-   "n": "MAHI",
-   "gid": "ASFZ-962-534-311",
-   "pm": "bKash"
-  }
- ],
+ "reqs": [],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
