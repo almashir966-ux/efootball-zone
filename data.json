@@ -288,7 +288,14 @@
    }
   ]
  },
- "reqs": [],
+ "reqs": [
+  {
+   "id": "qmxro9y40",
+   "n": "Shuvro",
+   "gid": "GBB_MBB",
+   "pm": "Nagad"
+  }
+ ],
  "hist": [
   {
    "t": " 0EA × ETZ GRAND CHAMPIONSHIP 1.0 🔥",
