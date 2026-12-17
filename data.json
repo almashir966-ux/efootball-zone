@@ -165,19 +165,22 @@
    "id": "mmxrns9cb87b",
    "n": "Shihab",
    "gid": "Shihab_FC",
-   "ph": "img/mxrns6xtz6p3.jpg"
+   "ph": "img/mxrns6xtz6p3.jpg",
+   "sel": false
   },
   {
    "id": "mmxrnsy6cs2s",
    "n": "Kanai",
    "gid": "Kanai_FC",
-   "ph": "img/mxrnsvzad82o.jpg"
+   "ph": "img/mxrnsvzad82o.jpg",
+   "sel": false
   },
   {
    "id": "mmxrntmz04rw",
    "n": "Tawhid",
    "gid": "Tawhid_FC",
-   "ph": "img/mxrntkxafyrk.jpg"
+   "ph": "img/mxrntkxafyrk.jpg",
+   "sel": false
   },
   {
    "id": "mmxrnucpzul8",
