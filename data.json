@@ -162,56 +162,56 @@
    "n": "Shihab",
    "gid": "Shihab_FC",
    "ph": "img/mxrns6xtz6p3.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnsy6cs2s",
    "n": "Kanai",
    "gid": "Kanai_FC",
    "ph": "img/mxrnsvzad82o.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrntmz04rw",
    "n": "Tawhid",
    "gid": "Tawhid_FC",
    "ph": "img/mxrntkxafyrk.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnucpzul8",
    "n": "Shariar",
    "gid": "Sahriar_FC",
    "ph": "img/mxrnuan4ez38.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnv1uchu3",
    "n": "Shadik",
    "gid": "SR_10",
    "ph": "img/mxrnuzr8tj20.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnvp0d9b2",
    "n": "Junayed",
    "gid": "Junayed_FC",
    "ph": "img/mxrnvn0wni1n.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnwcdjunw",
    "n": "Faysal",
    "gid": "Faysal_FC",
    "ph": "img/mxrnwa54spkm.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnwzebvhi",
    "n": "Abdullah",
    "gid": "Abdullah_FC",
    "ph": "img/mxrnwwr8j7h9.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnylp1wwh",
@@ -219,7 +219,7 @@
    "gid": "BYZID_BRO",
    "ph": "img/mxrnyst0kp69.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrnzo40bis",
@@ -227,28 +227,28 @@
    "gid": "ASQL-001-458-763",
    "ph": "img/mxro0hu1mibx.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro24qwrkc",
    "n": "Muzahid",
    "gid": "Muzahid_FC",
    "ph": "",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro3g3lem2",
    "n": "Musahid 2",
    "gid": "Musahid_FC",
    "ph": "img/mxro3ds8bgpl.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro4du2h7d",
    "n": "Imam",
    "gid": "Imam_FC",
    "ph": "",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro535f3oj",
@@ -256,7 +256,7 @@
    "gid": "ASAA-798-774-591",
    "ph": "img/mxro5bqcs723.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro6d3sul7",
@@ -264,7 +264,7 @@
    "gid": "ASFZ-962-534-311",
    "ph": "img/mxrobyslv76k.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxro8yrrpfw",
@@ -272,7 +272,7 @@
    "gid": "ASKD-855-026-927",
    "ph": "img/mxro940k6tq8.jpg",
    "paid": "bKash",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxroa2ru78x",
@@ -280,28 +280,28 @@
    "gid": "GBB_MBB",
    "ph": "img/mxroa9e5gzd7.jpg",
    "paid": "Nagad",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrof91a5n8",
    "n": "Lisan",
    "gid": "Lisan_FC",
    "ph": "img/mxrof5r7npmp.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxroi2f8w12",
    "n": "Nadim",
    "gid": "Nadim_FC",
    "ph": "img/mxroi061iwu4.jpg",
-   "sel": false
+   "sel": true
   },
   {
    "id": "mmxrol9i1pen",
    "n": "Saydur",
    "gid": "Saydur_FC",
    "ph": "",
-   "sel": false
+   "sel": true
   }
  ],
  "groups": {
