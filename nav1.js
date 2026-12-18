@@ -1,4 +1,4 @@
-/* nav.js (v2: নেভ ফিক্স + নোটিশ বোর্ড থিম + পুরো-সাইট AI) : নিচের নেভিগেশন বার (হোম, টুর্নামেন্ট, নোটিশ, WhatsApp, সদস্য, AI) + নোটিশ বোর্ড + AI সহকারী "স্ট্রাইকার" (স্টেডিয়াম নাইট থিম) */
+/* nav.js (v3: টুর্নামেন্ট কর্নার + সেন্টার WhatsApp + নেভ ফিক্স + নোটিশ বোর্ড থিম + পুরো-সাইট AI) : নিচের নেভিগেশন বার (হোম, টুর্নামেন্ট, নোটিশ, WhatsApp, সদস্য, AI) + নোটিশ বোর্ড + AI সহকারী "স্ট্রাইকার" (স্টেডিয়াম নাইট থিম) */
 (function(){
 var SV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">';
 var ICO={home:SV+'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>',cup:SV+'<path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4M9 20h6M10 17h4"/></svg>',bell:SV+'<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4l2-2z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>',users:SV+'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5 2.3 5 5.3"/></svg>',bot:SV+'<rect x="4" y="7" width="16" height="12" rx="4"/><path d="M12 7V4"/><circle cx="12" cy="3.3" r="1"/><circle cx="9" cy="13" r="1.3"/><circle cx="15" cy="13" r="1.3"/><path d="M2 12v3M22 12v3"/></svg>'};
@@ -62,6 +62,15 @@ var st2=document.createElement('style');st2.textContent=''
 +'.nbhr .tx{flex:1;min-width:0}.nbhr .tx b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nbhr .tx small{color:var(--mu);font-size:11px}'
 +'.nbhf{display:block;width:100%;padding:10px;text-align:center;border:0;background:none;color:var(--ac);font:inherit;font-weight:800;cursor:pointer}';
 document.head.appendChild(st2);
+var st3=document.createElement('style');st3.textContent=''
++'.lvfab{display:none!important}'
++'.tbn{grid-template-columns:1fr 1fr 1fr 86px 1fr 1fr 1fr!important}'
++'.tbd{position:absolute;top:6px;right:calc(50% - 16px);width:9px;height:9px;border-radius:50%;background:#ff3b3b;animation:nbp 1.6s infinite}'
++'.nbc.tpk{cursor:default}.tpg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 2px}'
++'.tpg div{background:rgba(182,255,46,.06);border:1px solid var(--ln);border-radius:10px;padding:6px 9px;min-width:0}.tpg small{display:block;color:var(--mu);font-size:11px}.tpg span{font-weight:700;font-size:14px;word-break:break-word}'
++'.tpw{margin-top:6px;font-size:14px}.tpsh{margin:14px 2px 2px;font-weight:800;color:var(--mu);font-size:13px}';
+document.head.appendChild(st3);
+
 
 var nav=document.createElement('nav');nav.className='tbn';nav.id='tbn';nav.setAttribute('aria-label','প্রধান মেনু');document.body.appendChild(nav);
 var ov=document.createElement('div');ov.className='dgb';ov.id='nvov';ov.onclick=function(e){if(e.target===ov)tbClose()};document.body.appendChild(ov);
@@ -69,14 +78,16 @@ var ch=null,openK='',hist=[],busy=false;
 function unread(){var s=+lsg('ntSeen')||0;return NT().filter(function(n){return n.d>s}).length}
 function waLink(){var c=S.cfg,u=c.wag;if(u&&/^https:\/\//.test(u))return u;var w=(c.wa||'').replace(/\D/g,'');if(w&&w.indexOf('880')!==0)w='88'+w;return w?'https://wa.me/'+w:'#'}
 function item(k,l,ic,on,badge){return '<button class="tbi'+(on?' on':'')+'" onclick="tbGo(\''+k+'\')" aria-label="'+esc(l)+'">'+ic+'<span>'+esc(l)+'</span>'+(badge?'<i class="tbb">'+badge+'</i>':'')+'</button>'}
+function liveItem(){var n=((S.cfg.lives||[]).filter(function(l){return l.on&&l.url})).length;return '<button class="tbi" onclick="tbGo(\'live\')" aria-label="লাইভ">'+ICO.tv+'<span>লাইভ</span>'+(n?'<i class="tbd"></i>':'')+'</button>'}
 function tbUpdate(){var show=(pg==='home'||pg==='login');nav.hidden=!show;if(!show)return;var u=unread();
- nav.innerHTML=item('home','হোম',ICO.home,!openK&&!ch)+item('tour','টুর্নামেন্ট',ICO.cup,false)+item('note','নোটিশ',ICO.bell,openK==='note',u>0?(u>9?'9+':u):'')
+ nav.innerHTML=item('home','হোম',ICO.home,!openK&&!ch)+item('tour','টুর্নামেন্ট',ICO.cup,openK==='tour')+item('note','নোটিশ',ICO.bell,openK==='note',u>0?(u>9?'9+':u):'')
  +'<a class="tbc" href="'+esc(waLink())+'" target="_blank" rel="noopener" aria-label="WhatsApp গ্রুপ"><span class="tbw">'+WA+'</span>WhatsApp</a>'
- +item('mem','সদস্য',ICO.users,openK==='mem')+(AI().on!==false?item('ai',nmAI(),ICO.bot,!!ch):'<span></span>')}
+ +item('mem','সদস্য',ICO.users,openK==='mem')+(AI().on!==false?item('ai',nmAI(),ICO.bot,!!ch):'<span></span>')+liveItem()}
 window.tbClose=function(){openK='';ov.classList.remove('o');ov.innerHTML='';tbUpdate()};
 window.tbGo=function(k){
  if(k==='home'){tbClose();aiClose();if(pg!=='home'&&typeof nav_==='function')nav_('home');scrollTo({top:0,behavior:'smooth'});return}
- if(k==='tour'){tbClose();aiClose();var hs=[].slice.call(document.querySelectorAll('#root h2')).filter(function(h){return /পয়েন্ট টেবিল|চলমান/.test(h.textContent)})[0];if(hs)hs.scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(k==='tour'){aiClose();showTour();return}
+ if(k==='live'){tbClose();aiClose();var f=document.querySelector('.lvfab');if(f)f.click();else if(typeof lvOpen==='function')lvOpen();return}
  if(k==='note'){aiClose();showNote();return}
  if(k==='mem'){aiClose();showMem();return}
  if(k==='ai'){tbClose();aiOpen()}};
@@ -96,14 +107,64 @@ function showNote(keep){
  +(a.length?a.map(function(n){var c=ct(n.c);return '<div class="nbc'+(n.imp?' imp':'')+'" style="--nc:'+(n.imp?'#ff4d4d':c[2])+'" onclick="this.classList.toggle(\'x\')"><div class="nbm">'+(n.imp?'<span class="nbg u">🚨 জরুরি</span>':'<span class="nbg">'+c[0]+' '+c[1]+'</span>')+(n.d>nbPrev?'<span class="nbg n">নতুন</span>':'')+'<span>'+esc(ago(n.d))+'</span></div><b>'+esc(n.t)+'</b>'+(n.b?'<p>'+esc(n.b)+'</p>':'')+'</div>'}).join(''):'<div class="nbe"><i>📭</i>'+(nbF==='imp'?'কোনো জরুরি নোটিশ নেই।':'এখনো কোনো নোটিশ নেই।')+'<br><small>নতুন ঘোষণা এলে এখানে দেখা যাবে।</small></div>')+'</div>';
  ov.classList.add('o');tbUpdate()}
 window.nbFilt=function(k){nbF=k;showNote(true)};
-function nbHome(){
- var old=document.getElementById('nbHome');if(old)old.remove();
- if(typeof pg==='undefined'||pg!=='home')return;var root=document.getElementById('root');if(!root)return;
- var all=nsort(),top=all.slice(0,3),u=unread(),el=document.createElement('section');el.id='nbHome';el.className='nbhm';
- el.innerHTML='<div class="hd"><span class="nbl"></span><b>📌 নোটিশ বোর্ড</b>'+(u?'<em>'+bn(u)+' নতুন</em>':'')+'</div>'
- +(top.length?top.map(function(n){return '<button class="nbhr'+(n.imp?' imp':'')+'" onclick="tbGo(\'note\')"><span class="ic">'+(n.imp?'🚨':ct(n.c)[0])+'</span><span class="tx"><b>'+esc(n.t)+'</b><small>'+esc(ago(n.d))+'</small></span></button>'}).join('')+'<button class="nbhf" onclick="tbGo(\'note\')">সব নোটিশ দেখুন ('+bn(all.length)+') →</button>'
- :'<div class="nbe" style="border:0"><i>📭</i>এখনো কোনো নোটিশ নেই।<br><small>নতুন ঘোষণা এলে এখানে দেখা যাবে।</small></div>');
- root.insertBefore(el,root.firstChild)}
+function nbHome(){var o=document.getElementById('nbHome');if(o)o.remove()}
+/* ---------- টুর্নামেন্ট কর্নার (চলমান / আসন্ন / আগের ও ইতিহাস) ---------- */
+ICO.tv=SV+'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 3l4 3 4-3"/></svg>';
+function TR(){return S.cfg.tours||(S.cfg.tours=[])}
+var TS={up:['📅','আসন্ন','#38bdf8'],run:['🔴','চলমান','#ff4d4d'],done:['🏆','সমাপ্ত','#fbbf24']};
+function stSel(v,attr){return '<select '+attr+'>'+Object.keys(TS).map(function(k){return '<option value="'+k+'"'+(v===k?' selected':'')+'>'+TS[k][0]+' '+TS[k][1]+'</option>'}).join('')+'</select>'}
+function fmtDate(d){if(!d)return '';var x=new Date(d+'T00:00:00');return isNaN(x)?d:x.toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'})}
+function dleft(d){if(!d)return '';var x=new Date(d+'T00:00:00'),n=new Date();n.setHours(0,0,0,0);if(isNaN(x))return '';var k=Math.round((x-n)/864e5);return k>0?'আর '+bn(k)+' দিন বাকি':k===0?'আজই শুরু!':''}
+function cell(l,v){return v?'<div><small>'+l+'</small><span>'+esc(v)+'</span></div>':''}
+function medals(x){return (x.ch?'<div class="tpw">🥇 <b>'+esc(x.ch)+'</b></div>':'')+(x.ru?'<div class="tpw">🥈 <b>'+esc(x.ru)+'</b></div>':'')+(x.th?'<div class="tpw">🥉 <b>'+esc(x.th)+'</b></div>':'')}
+function trCard(x,tag){var s=TS[x.st]||TS.up,dl=x.st==='up'?dleft(x.d):'';
+ return '<div class="nbc tpk" style="--nc:'+s[2]+'"><div class="nbm"><span class="nbg">'+s[0]+' '+s[1]+'</span>'+(tag?'<span class="nbg n">'+tag+'</span>':'')+(dl?'<span>'+esc(dl)+'</span>':'')+'</div><b>'+esc(x.t)+'</b><div class="tpg">'+cell('📅 তারিখ',fmtDate(x.d))+cell('💰 এন্ট্রি ফি',x.fee)+cell('👥 প্লেয়ার',x.pl)+cell('🎁 প্রাইজ',x.pz)+'</div>'+medals(x)+(x.n?'<p>'+esc(x.n)+'</p>':'')+'</div>'}
+function curCard(){var c=S.cfg,R=rd(),n=drawnN()||+c.cap||S.members.length,gd=S.m.filter(function(x){return x.sa!=null}).length,f=R.length?R[R.length-1].ms[0]:null,fin=!!(f&&f.w!=null),stage='';
+ if(fin)stage='🏁 সমাপ্ত';else{R.forEach(function(r){if(r.ms.some(function(m){return m.res&&m.res.sa!=null}))stage=r.name});if(!stage)stage=S.m.length?'গ্রুপ পর্ব ('+bn(gd)+'/'+bn(S.m.length)+' ম্যাচ)':'ড্র বাকি'}
+ var open=!!(c.reg&&c.reg.open);
+ return '<div class="nbc tpk" style="--nc:#ff4d4d"><div class="nbm"><span class="nbg u">🔴 চলমান</span></div><b>'+esc(c.title||'চলমান টুর্নামেন্ট')+'</b><div class="tpg">'+cell('💰 এন্ট্রি ফি',c.fee)+cell('👥 প্লেয়ার',n?bn(n)+' জন':'')+cell('🧩 গ্রুপ',L.length?bn(L.length)+'টি':'')+cell('📍 এখন',stage)+cell('📝 রেজিস্ট্রেশন',open?'চালু':'বন্ধ')+'</div>'
+ +(fin?medals({ch:tnm(f.t[f.w]),ru:tnm(f.t[1-f.w])}):'')
+ +'<div class="row" style="margin-top:10px"><button class="btn" onclick="tpScroll()">📊 টেবিল ও ম্যাচ</button>'+(open?'<button class="btn g" onclick="tbClose();if(window.openReg)openReg()">📝 রেজিস্ট্রেশন</button>':'')+'</div></div>'}
+var tpT='run';
+function showTour(keep){
+ if(!keep)tpT='run';openK='tour';
+ var T=TR(),run=T.filter(function(x){return x.st==='run'}),up=T.filter(function(x){return x.st==='up'}).sort(function(a,b){return (a.d||'9')<(b.d||'9')?-1:1}),dn=T.filter(function(x){return x.st==='done'}).sort(function(a,b){return (b.d||'')<(a.d||'')?-1:1}),h='';
+ if(tpT==='run')h=curCard()+run.map(function(x){return trCard(x)}).join('');
+ else if(tpT==='up')h=up.length?up.map(function(x){return trCard(x)}).join(''):'<div class="nbe"><i>📅</i>আসন্ন কোনো টুর্নামেন্ট এখনো ঘোষণা হয়নি।<br><small>নতুন টুর্নামেন্ট ঘোষণা হলে এখানে দেখা যাবে।</small></div>';
+ else h=dn.length?'<div class="tpsh">⏮ আগের টুর্নামেন্ট</div>'+trCard(dn[0],'সর্বশেষ')+(dn.length>1?'<div class="tpsh">📜 ইতিহাস ('+bn(dn.length-1)+')</div>'+dn.slice(1).map(function(x){return trCard(x)}).join(''):''):'<div class="nbe"><i>📜</i>এখনো কোনো আগের টুর্নামেন্ট নেই।<br><small>টুর্নামেন্ট শেষ হলে চ্যাম্পিয়নসহ এখানে জমা থাকবে।</small></div>';
+ function tb(k,l,n){return '<button class="'+(tpT===k?'on':'')+'" onclick="tpTab(\''+k+'\')">'+l+' ('+bn(n)+')</button>'}
+ ov.innerHTML='<div class="drs"><div class="nbh"><span class="nbl"></span><div style="flex:1"><h2>🏆 টুর্নামেন্ট কর্নার</h2><small>চলমান · আসন্ন · আগের ও ইতিহাস</small></div><button class="btn g" onclick="tbClose()">✕</button></div>'
+ +'<div class="nbtb">'+tb('run','🔴 চলমান',1+run.length)+tb('up','📅 আসন্ন',up.length)+tb('hist','🏆 আগের ও ইতিহাস',dn.length)+'</div>'+h+'</div>';
+ ov.classList.add('o');tbUpdate()}
+window.tpTab=function(k){tpT=k;showTour(true)};
+window.tpScroll=function(){aiClose();tbClose();var hs=[].slice.call(document.querySelectorAll('#root h2')).filter(function(h){return /পয়েন্ট টেবিল|চলমান/.test(h.textContent)})[0];if(hs)hs.scrollIntoView({behavior:'smooth',block:'start'})};
+/* ---- এডমিন: টুর্নামেন্ট তালিকা ---- */
+window.trAdd=function(){var t=($('#trt').value||'').trim();if(!t)return say('টুর্নামেন্টের নাম লিখুন');function v(i){return ($(i).value||'').trim()}TR().unshift({id:'t'+Date.now().toString(36),t:t,st:$('#trs').value||'up',d:$('#trd').value||'',fee:v('#trf'),pl:v('#trp'),pz:v('#trz'),ch:v('#trc'),ru:v('#trr'),th:v('#trh'),n:v('#trn')});mk()};
+window.trSet=function(i,k,v){TR()[i][k]=v;mk()};
+window.trDel=function(i){ask('এই টুর্নামেন্ট মুছবেন?',function(){TR().splice(i,1);mk()})};
+function trSec(){var a=TR();
+ return '<h2 id="trsec">🏆 টুর্নামেন্ট তালিকা</h2><div class="card"><label>নাম</label><input id="trt"><label>অবস্থা</label>'+stSel('up','id="trs"')+'<label>তারিখ</label><input id="trd" type="date"><label>এন্ট্রি ফি</label><input id="trf"><label>প্লেয়ার সংখ্যা</label><input id="trp"><label>প্রাইজ</label><input id="trz"><label>চ্যাম্পিয়ন</label><input id="trc"><label>রানার-আপ</label><input id="trr"><label>৩য় স্থান</label><input id="trh"><label>নোট</label><textarea id="trn" rows="2"></textarea><div class="row"><button class="btn" onclick="trAdd()">+ টুর্নামেন্ট যোগ করুন</button></div><p class="hint">সাইটের বর্তমান টুর্নামেন্ট নিজে থেকেই "চলমান" ট্যাবে দেখায়। শেষ হলে এখানে "সমাপ্ত" দিয়ে চ্যাম্পিয়নসহ যোগ করলে ইতিহাসে জমা থাকবে। যোগ করে নিচের প্রকাশ করুন চাপুন।</p></div>'
+ +a.map(function(x,i){function f(k,l){return '<label>'+l+'</label><input value="'+esc(x[k]||'')+'" onchange="trSet('+i+',\''+k+'\',this.value)">'}
+  return '<div class="card"><b>'+esc(x.t)+'</b>'+f('t','নাম')+'<label>অবস্থা</label>'+stSel(x.st,'onchange="trSet('+i+',\'st\',this.value)"')+'<label>তারিখ</label><input type="date" value="'+esc(x.d||'')+'" onchange="trSet('+i+',\'d\',this.value)">'+f('fee','এন্ট্রি ফি')+f('pl','প্লেয়ার সংখ্যা')+f('pz','প্রাইজ')+f('ch','চ্যাম্পিয়ন')+f('ru','রানার-আপ')+f('th','৩য় স্থান')+'<label>নোট</label><textarea rows="2" onchange="trSet('+i+',\'n\',this.value)">'+esc(x.n||'')+'</textarea><div class="row"><button class="btn g" onclick="trDel('+i+')">🗑️ মুছুন</button></div></div>'}).join('')}
+/* ---- হোম পেজ: ব্যানার একদম উপরে + ফাঁকা জায়গা কমানো ---- */
+var pgBusy=false;
+function hdrBottom(){var b=0;try{[].slice.call(document.querySelectorAll('body *')).forEach(function(e){if(nav.contains(e)||ov.contains(e))return;var r=e.getBoundingClientRect();if(r.top>2||r.top<-2||r.height<30||r.height>170||r.width<innerWidth*.8)return;var p=getComputedStyle(e).position;if(p==='fixed'||p==='sticky')b=Math.max(b,r.bottom)})}catch(e){}if(!b){var h=document.querySelector('header');if(h)b=h.getBoundingClientRect().bottom}return b}
+function pgFix(){
+ if(pgBusy)return;var root=document.getElementById('root');if(!root)return;pgBusy=true;
+ try{
+  root.style.paddingTop='';root.style.marginTop='';
+  [].slice.call(root.children).forEach(function(k){if(k.hasAttribute('data-gap')){k.style.display='';k.removeAttribute('data-gap')}});
+  if(typeof pg==='undefined'||pg!=='home')return;
+  var im=[].slice.call(root.querySelectorAll('img')).filter(function(i){return i.offsetWidth>=250&&i.offsetHeight>=100})[0],bnr=null;
+  if(im){bnr=im;while(bnr.parentElement&&bnr.parentElement!==root)bnr=bnr.parentElement;if(bnr.parentElement!==root)bnr=null}
+  if(bnr&&root.firstElementChild!==bnr)root.insertBefore(bnr,root.firstChild);
+  var first=null,kids=[].slice.call(root.children);
+  for(var i=0;i<kids.length;i++){var k=kids[i];if(/^(SCRIPT|STYLE)$/.test(k.tagName))continue;var has=(k.textContent||'').trim().length>0||k.querySelector('img,svg,canvas,video,iframe,input,button,select,textarea');if(has){first=k;break}if(k.offsetHeight>0){k.setAttribute('data-gap','1');k.style.display='none'}}
+  if(first&&(window.scrollY||0)<10){var hb=hdrBottom(),gap=first.getBoundingClientRect().top-hb;
+   if(hb&&gap>24){root.style.paddingTop='0px';gap=first.getBoundingClientRect().top-hb;if(gap>24)root.style.marginTop=(-(gap-10))+'px'}}
+ }catch(e){}finally{pgBusy=false}}
+window.addEventListener('load',function(){pgFix();setTimeout(pgFix,400)});
+
 
 function showMem(){var c=S.cfg;openK='mem';
  ov.innerHTML='<div class="drs"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h2 style="margin:0">👥 সদস্য</h2><button class="btn g" onclick="tbClose()">✕</button></div><b>🛡️ এডমিন</b><div class="ml" style="margin:8px 0 14px">'
@@ -161,6 +222,7 @@ INT.push(
  {id:'pl',w:['প্লেয়ার তালিকা','প্লেয়ার লিস্ট','কারা কারা খেলছে','কে কে খেলছে','সব প্লেয়ার','সদস্য তালিকা','কতজন প্লেয়ার','কতজন সদস্য','players','player list'],f:function(){var n=S.members.length,gs=L.map(function(g){var m=S.groups[g]||[];return m.length?'গ্রুপ '+g+': '+m.map(pName).join(', '):''}).filter(Boolean);return{t:'🎮 মোট প্লেয়ার: '+n+' জন'+(gs.length?'\n\n'+gs.join('\n'):'\n'+S.members.slice(0,30).map(function(m){return '• '+m.n}).join('\n')),a:[A_('👥 সদস্য তালিকা','mem')]}}},
  {id:'help',w:['সাহায্য','help','কী কী জানো','কি কি জানো','কিভাবে ব্যবহার','কীভাবে ব্যবহার','ফিচার','মেনু'],f:function(){return{t:'আমি এই সাইটের সবকিছু বলতে পারি:\n• টুর্নামেন্ট, ফি, রেজিস্ট্রেশন, নিয়ম, প্রাইজ\n• গ্রুপ (যেমন "গ্রুপ A") ও পয়েন্ট টেবিল\n• প্লেয়ারের নাম লিখলে তার গ্রুপ, পয়েন্ট ও ম্যাচ\n• আজকের/পরের ম্যাচ, ফলাফল, নকআউট ব্র্যাকেট, চ্যাম্পিয়ন\n• নোটিশ, লাইভ, এডমিনের যোগাযোগ\nবাংলা বা Banglish—যেভাবে খুশি লিখুন।',a:[A_('🔔 নোটিশ','note'),A_('📝 রেজিস্ট্রেশন','reg')]}}}
 );
+INT.push({id:'tl',w:['আসন্ন','আগের টুর্নামেন্ট','আগের চ্যাম্পিয়ন','ইতিহাস','হিস্ট্রি','upcoming','history','previous','পরের টুর্নামেন্ট','নতুন টুর্নামেন্ট'],f:function(){var T=TR(),up=T.filter(function(x){return x.st==='up'}),dn=T.filter(function(x){return x.st==='done'}),tx=up.length?'📅 আসন্ন:\n'+up.map(function(x){return '• '+x.t+(x.d?' — '+fmtDate(x.d):'')+(x.fee?' (ফি: '+x.fee+')':'')}).join('\n'):'📅 আসন্ন কোনো টুর্নামেন্ট এখনো ঘোষণা হয়নি।';tx+='\n\n🔴 চলমান: '+(S.cfg.title||'—');if(dn.length)tx+='\n\n🏆 আগের টুর্নামেন্ট:\n'+dn.slice(0,5).map(function(x){return '• '+x.t+(x.ch?' — চ্যাম্পিয়ন: '+x.ch:'')}).join('\n');return{t:tx,a:[A_('🏆 টুর্নামেন্ট কর্নার','tp')]}}});
 function aiPlayer(txt){
  try{
   var gm=txt.match(/(?:গ্রুপ|group)\s*([a-z])(?![a-z])/);
@@ -195,11 +257,11 @@ function aiAnswer(q){var txt=norm(q),qa=AI().qa||[],best=null,bs=0;
  var pr=aiPlayer(txt);if(pr)return pr;var b=null,m=0;INT.forEach(function(i){var sc=score(txt,i.w);if(sc>m){m=sc;b=i}});if(b)return b.f();var dp=aiDeep(q);if(dp)return dp;
  return{t:'দুঃখিত, এই প্রশ্নের উত্তর আমার কাছে নেই। নিচের বিষয়গুলো জিজ্ঞেস করতে পারেন, নইলে সরাসরি এডমিনের সাথে যোগাযোগ করুন।',a:[A_('📞 এডমিনের সাথে যোগাযোগ','contactAdm')]}}
 window.aiAnswer=aiAnswer;
-var CHIPS=['টুর্নামেন্ট কী?','কীভাবে রেজিস্ট্রেশন করব?','ফি কত?','নিয়ম কী?','আজকের ম্যাচ','ফলাফল','টেবিলে কে এগিয়ে?','নকআউট ব্র্যাকেট','প্লেয়ার তালিকা','নোটিশ','প্রাইজ কত?','আমাদের উদ্দেশ্য কী?','যোগাযোগ'];
+var CHIPS=['টুর্নামেন্ট কী?','কীভাবে রেজিস্ট্রেশন করব?','ফি কত?','নিয়ম কী?','আজকের ম্যাচ','ফলাফল','টেবিলে কে এগিয়ে?','নকআউট ব্র্যাকেট','প্লেয়ার তালিকা','আসন্ন টুর্নামেন্ট','আগের চ্যাম্পিয়ন','নোটিশ','প্রাইজ কত?','আমাদের উদ্দেশ্য কী?','যোগাযোগ'];
 function nlbr(s){return esc(s).replace(/\n/g,'<br>')}
 function aiScroll(){var m=document.getElementById('aim');if(m)m.scrollTop=m.scrollHeight}
 function addMsg(who,html,acts){var m=document.getElementById('aim');if(!m)return null;var d=document.createElement('div');d.className='ab '+who;d.innerHTML=(who==='b'?'':'')+html;m.appendChild(d);if(acts&&acts.length){var a=document.createElement('div');a.className='aa';acts.forEach(function(x){var b=document.createElement('button');b.textContent=x[0];b.onclick=function(){aiAct(x[1])};a.appendChild(b)});d.appendChild(a)}aiScroll();return d}
-window.aiAct=function(k){if(k==='reg'){aiClose();if(typeof openReg==='function')openReg()}else if(k==='wag'){window.open(waLink(),'_blank','noopener')}else if(k==='live'){aiClose();if(typeof lvOpen==='function')lvOpen()}else if(k==='note'){aiClose();showNote()}else if(k==='tour'){tbGo('tour')}else if(k==='mem'){aiClose();showMem()}else if(k.indexOf('sec:')===0){aiClose();goSec(k.slice(4))}else if(k==='contactAdm'){aiSend('যোগাযোগ',true)}};
+window.aiAct=function(k){if(k==='reg'){aiClose();if(typeof openReg==='function')openReg()}else if(k==='wag'){window.open(waLink(),'_blank','noopener')}else if(k==='live'){aiClose();if(typeof lvOpen==='function')lvOpen()}else if(k==='note'){aiClose();showNote()}else if(k==='tour'){tpScroll()}else if(k==='tp'){aiClose();showTour()}else if(k==='mem'){aiClose();showMem()}else if(k.indexOf('sec:')===0){aiClose();goSec(k.slice(4))}else if(k==='contactAdm'){aiSend('যোগাযোগ',true)}};
 function typing(){var m=document.getElementById('aim');var d=document.createElement('div');d.className='ty';d.id='aity';d.innerHTML='<i>⚽</i><i>⚽</i><i>⚽</i>';m.appendChild(d);aiScroll()}
 function untype(){var t=document.getElementById('aity');if(t)t.remove()}
 function reveal(r){var fast=document.documentElement.classList.contains('lite')||(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches),words=r.t.split(/(\s+)/),d=addMsg('b','',null);
@@ -223,7 +285,7 @@ window.aiQAAdd=function(){var q=($('#aqq').value||'').trim(),a=($('#aqa').value|
 window.aiQASet=function(i,k,v){AI().qa[i][k]=v;mk()};
 window.aiQADel=function(i){AI().qa.splice(i,1);mk()};
 function adminSec(){var a=AI(),n=NT();
- return '<h2 id="ntsec">🔔 নোটিশ বোর্ড</h2><div class="card"><label>শিরোনাম</label><input id="ntt"><label>ধরন</label>'+catSel('gen','id="ntc"')+'<label>নোটিশ</label><textarea id="ntb" rows="3"></textarea><label><input type="checkbox" id="nti" style="width:auto"> জরুরি (লাল দাগ ও সবার উপরে)</label><div class="row"><button class="btn" onclick="ntAdd()">+ নোটিশ যোগ করুন</button></div><p class="hint">যোগ করে নিচের প্রকাশ করুন চাপুন। প্লেয়ারদের নোটিশ আইকনে নতুনের সংখ্যা দেখাবে।</p></div>'
+ return trSec()+'<h2 id="ntsec">🔔 নোটিশ বোর্ড</h2><div class="card"><label>শিরোনাম</label><input id="ntt"><label>ধরন</label>'+catSel('gen','id="ntc"')+'<label>নোটিশ</label><textarea id="ntb" rows="3"></textarea><label><input type="checkbox" id="nti" style="width:auto"> জরুরি (লাল দাগ ও সবার উপরে)</label><div class="row"><button class="btn" onclick="ntAdd()">+ নোটিশ যোগ করুন</button></div><p class="hint">যোগ করে নিচের প্রকাশ করুন চাপুন। প্লেয়ারদের নোটিশ আইকনে নতুনের সংখ্যা দেখাবে।</p></div>'
  +n.map(function(x,i){return '<div class="card"'+(x.imp?' style="border-color:#ff5a5a"':'')+'><label>শিরোনাম</label><input value="'+esc(x.t)+'" onchange="ntSet('+i+',\'t\',this.value)"><label>ধরন</label>'+catSel(x.c,'onchange="ntSet('+i+',\'c\',this.value)"')+'<label>নোটিশ</label><textarea rows="3" onchange="ntSet('+i+',\'b\',this.value)">'+esc(x.b)+'</textarea><label><input type="checkbox" style="width:auto" '+(x.imp?'checked':'')+' onchange="ntSet('+i+',\'imp\',this.checked)"> জরুরি</label><div class="row"><button class="btn g" onclick="ntDel('+i+')">🗑️ মুছুন</button></div></div>'}).join('')
  +'<h2 id="aisec">🤖 AI সহকারী</h2><div class="card"><label><input type="checkbox" style="width:auto" '+(a.on!==false?'checked':'')+' onchange="aiS(\'on\',this.checked)"> AI সহকারী চালু</label><label>সহকারীর নাম</label><input value="'+esc(a.name||'')+'" placeholder="স্ট্রাইকার" onchange="aiS(\'name\',this.value)"><label>শুরুর বার্তা (খালি = ডিফল্ট)</label><input value="'+esc(a.greet||'')+'" onchange="aiS(\'greet\',this.value)">'
  +'<label>আমাদের সম্পর্কে (গ্রুপ/কমিউনিটি)</label><textarea rows="3" onchange="aiS(\'about\',this.value)">'+esc(a.about||'')+'</textarea><label>আমাদের উদ্দেশ্য</label><textarea rows="3" onchange="aiS(\'purpose\',this.value)">'+esc(a.purpose||'')+'</textarea><label>প্রাইজের তথ্য</label><textarea rows="2" onchange="aiS(\'prize\',this.value)">'+esc(a.prize||'')+'</textarea><label>অতিরিক্ত নিয়ম (নিয়মের উত্তরের শেষে যোগ হবে)</label><textarea rows="3" onchange="aiS(\'rules\',this.value)">'+esc(a.rules||'')+'</textarea>'
@@ -232,6 +294,6 @@ function adminSec(){var a=AI(),n=NT();
  +(a.qa||[]).map(function(e,i){return '<div class="card"><label>প্রশ্ন / কীওয়ার্ড</label><input value="'+esc(e.q)+'" onchange="aiQASet('+i+',\'q\',this.value)"><label>উত্তর</label><textarea rows="3" onchange="aiQASet('+i+',\'a\',this.value)">'+esc(e.a)+'</textarea><div class="row"><button class="btn g" onclick="aiQADel('+i+')">🗑️ মুছুন</button></div></div>'}).join('')}
 var MK='<h2>🖼️ স্লাইড ব্যানার</h2>',_ad=window.adminPg;
 window.adminPg=function(){var h=_ad(),s=adminSec();return h.indexOf(MK)>=0?h.replace(MK,s+MK):s+h};
-var _r=window.render;window.render=function(){_r();nbHome();tbUpdate()};
+var _r=window.render;window.render=function(){_r();nbHome();tbUpdate();pgFix();setTimeout(pgFix,350)};
 if(typeof render==='function')render();
 })();
