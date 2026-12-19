@@ -190,7 +190,7 @@
   },
   "tours": [],
   "bgx": {
-   "p": "stadium",
+   "p": "plain",
    "anim": true,
    "dim": 0,
    "zm": 0.92,
