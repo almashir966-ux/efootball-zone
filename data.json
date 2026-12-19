@@ -190,11 +190,11 @@
   },
   "tours": [],
   "bgx": {
-   "p": "carbon",
+   "p": "stadium",
    "anim": true,
    "dim": 0,
    "zm": 0.92,
-   "lite": "off"
+   "lite": "on"
   }
  },
  "members": [
