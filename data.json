@@ -194,7 +194,7 @@
    "anim": true,
    "dim": 0,
    "zm": 0.92,
-   "lite": "on"
+   "lite": "auto"
   }
  },
  "members": [
