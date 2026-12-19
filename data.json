@@ -193,7 +193,8 @@
    "p": "carbon",
    "anim": true,
    "dim": 0,
-   "zm": 0.92
+   "zm": 0.92,
+   "lite": "off"
   }
  },
  "members": [
