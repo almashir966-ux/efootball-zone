@@ -188,7 +188,13 @@
     }
    ]
   },
-  "tours": []
+  "tours": [],
+  "bgx": {
+   "p": "aurora",
+   "anim": true,
+   "dim": 0,
+   "zm": 0.96
+  }
  },
  "members": [
   {
