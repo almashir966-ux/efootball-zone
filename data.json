@@ -73,25 +73,7 @@
    "m": "",
    "next": "Upcoming live "
   },
-  "lives": [
-   {
-    "id": "lmxvn4yz6x5",
-    "on": false,
-    "url": "https://www.twitch.tv/mashir30?sr=a",
-    "title": "",
-    "m": "",
-    "a": {
-     "n": "",
-     "ph": "",
-     "pid": ""
-    },
-    "b": {
-     "n": "",
-     "ph": "",
-     "pid": ""
-    }
-   }
-  ],
+  "lives": [],
   "lnext": "",
   "fab": true,
   "ads": {
